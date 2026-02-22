@@ -1,0 +1,40 @@
+# HIGHGRAVITY API Dependencies
+
+# Core dependencies
+requests>=2.31.0
+urllib3>=2.0.0
+jsonschema>=4.17.0
+
+# Security and encryption
+cryptography>=41.0.0
+
+# Optional TPM support (uncomment if needed)
+# tpm2-pytss>=2.0.0
+
+# Development dependencies (optional)
+pytest>=7.0.0
+pytest-cov>=4.0.0
+black>=23.0.0
+flake8>=6.0.0
+mypy>=1.0.0
+
+# Standard library modules (for reference only)
+# These are included with Python 3.8+
+# - socket
+# - ssl
+# - json
+# - time
+# - threading
+# - uuid
+# - urllib.parse
+# - pathlib
+# - dataclasses
+# - typing
+# - os
+# - sys
+# - getpass
+# - hashlib
+# - base64
+# - webbrowser
+# - subprocess
+# - tempfile
